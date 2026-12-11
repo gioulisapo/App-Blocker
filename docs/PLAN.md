@@ -110,3 +110,7 @@ UsageSession
 - Focus mode / schedules per time-of-day (e.g. block after 22:00)
 - Cloud sync or backup
 - iOS
+
+---
+
+See [PLAN-DETAILED.md](PLAN-DETAILED.md) for the full step-by-step build plan with all technical choices and alternatives.
